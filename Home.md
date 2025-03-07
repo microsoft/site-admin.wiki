@@ -30,6 +30,11 @@ The application runs under the context of the user, and requires the user to be 
 * [[Import Flow]]
 * [[Create Function App]]
 
+## Configuration/User Guide
+
+* [[Configure App]]
+* [[App Overview]]
+
 ## Enhancements/Issues
 
 Submit an [issue](https://github.com/spsprinkles/site-admin/issues) through GitHub for any issues or enhancement requests.
