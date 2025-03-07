@@ -26,9 +26,9 @@ The application runs under the context of the user, and requires the user to be 
 
 ## Setup
 
-* Install SPFx App
-* Import Power Automate Flow
-* Create Function App
+* [[Install SPFx]]
+* [[Import Flow]]
+* [[Create Function App]]
 
 ## Enhancements/Issues
 
