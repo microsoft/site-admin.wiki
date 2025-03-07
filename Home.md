@@ -18,12 +18,6 @@ This solution will utilize the `Item Created` trigger to run the flow. The `Http
 
 This solution utilizes an Azure Function to complete the requests requiring PowerShell.
 
-### Architecture
-
-![Architecture](./images/architecture.png)
-
-The application runs under the context of the user, and requires the user to be the `Site Collection Administrator` of the site for it to load.
-
 ## Setup
 
 * [[Install SPFx]]
