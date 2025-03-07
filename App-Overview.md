@@ -1,5 +1,3 @@
-## Overview
-
 ### Architecture
 
 ![Architecture](./images/architecture.png)

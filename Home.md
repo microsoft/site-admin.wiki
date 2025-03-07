@@ -1,5 +1,3 @@
-## Overview
-
 The Site Admin Tool helps site administrators manage their site collections. It provides automation and configuration options that may not exist in the GUI. Changes to the site are completed using the REST API. Some configuration changes can only be done in PowerShell, so an Azure Function App is used to complete those requests.
 
 ![Main App](./images/app.png)
