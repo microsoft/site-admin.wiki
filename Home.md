@@ -32,7 +32,7 @@ The application runs under the context of the user, and requires the user to be 
 
 ## Configuration/User Guide
 
-* [[Configure App]]
+* [[App Configuration]]
 * [[App Overview]]
 
 ## Enhancements/Issues
