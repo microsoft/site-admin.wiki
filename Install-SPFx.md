@@ -32,7 +32,7 @@ Add-PnPSiteCollectionAppCatalog -Site https://tenant.sharepoint.com/sites/helpde
 
 Access the site's app catalog we just created. Based on the above example, it would be `https://tenant.sharepoint.com/sites/helpdesk/appcatalog`. Click on the `Upload` button and select the `site-admin.sppkg` SPFx package file.
 
-![Upload App](./images/upload-app.png)
+![Upload App](./images/upload-sc-app.png)
 
 ##### 3. Trust & Enable App
 
