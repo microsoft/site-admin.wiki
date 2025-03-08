@@ -96,6 +96,8 @@ Click on the `Install` button to create the required list for the solution.
 
 By default this list will inherit the permissions of the site. We will want to utilize the default owners/members/visitor groups to manage permissions to the list, and allow visitors to write to it. Update the visitor's permission to contribute and click on `Configure` to update the list permissions.
 
+![List Security](./images/list-security.png)
+
 ##### 5. Publish Page
 
 The last step is to publish the page.
