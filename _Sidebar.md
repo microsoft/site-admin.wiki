@@ -1,8 +1,8 @@
 * [[Home]]
 * Setup
   * [[Install SPFx]]
-  * [[Import Flow]]
   * [[Create Function App]]
+  * [[Import Flow]]
 * Application
   * [[App Configuration]]
   * [[App Overview]]
