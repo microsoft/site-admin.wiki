@@ -1,6 +1,12 @@
-| ![Management](./images/tab-mgmt.png) | ![Features](./images/tab-features.png) |
-
 The management and features tab contain the configuration settings affecting all sites in the site collection.
+
+### Management Tab
+
+![Management](./images/tab-mgmt.png)
+
+### Features Tab
+
+![Features](./images/tab-features.png)
 
 ### Configuration
 
