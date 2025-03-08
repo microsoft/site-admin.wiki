@@ -84,7 +84,7 @@ Access the target site's `Site Contents` to create the page for the solution.
 
 Click the `+` sign to add a webpart to the page. Scroll down to the `Advanced` section, and select the `Site Admin Tool` webpart.
 
-![Add Webpart](./images/wp.png)
+![Add Webpart](./images/add-wp.png)
 
 ##### 3. Install List
 
