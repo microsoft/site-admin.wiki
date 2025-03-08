@@ -1,4 +1,4 @@
-The PowerShell Script will use the SharePoint PnP PowerShell library to make configuration changes to SharePoint sites. We will need to create an application registration in `Microsoft Entra` and create certificate for the `Function App`.
+The PowerShell Script will use the SharePoint PnP PowerShell library to make configuration changes to SharePoint sites. We will need to create an application registration in `Microsoft Entra` and create certificate for the `Function App`. This application will need to be able to make changes to all sites in the tenant, which is the `Sites.FullControl.All` graph api permission.
 
 ### 1. Create App Registration
 
@@ -20,7 +20,11 @@ Note the application (client) id and tenant information from the app registratio
 
 ### 4. Create Cerificate
 
+_TODO: Need to complete this section._
+
 ### 5. Add Certificate
+
+_TODO: Need to complete this section._
 
 ### 6. Add API Permission
 

@@ -28,5 +28,3 @@ Select `Consumption` and then `Select`. The default `Flex Consumption` plan will
 Fill in the required sections and then click on `Review + Create`.
 
 ![Configure Function App](./images/configure-function-app.png)
-
-### Configure Function App
