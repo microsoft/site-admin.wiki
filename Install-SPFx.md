@@ -1,8 +1,8 @@
 ### Tenant vs Site Collection App Catalog
 
-This solution is recommended to be in a single location in the tenant for everyone to use. If you install the app in the tenant app catalog, then it will be made available for others to install. To restrict this, you can install it to a site collection app catalog. Below will be the instructions for both options.
+This solution is recommended to be in a single location in the tenant for everyone to use. We have two options for installing a solution for the tenant and a single site collection. If you install the app in the tenant app catalog, then it will be made available for anyone to install it within the tenant. To restrict this, you can install choose to install it to a site collection app catalog. Below will be the instructions for both options.
 
-#### Site Collection App Catalog
+#### Option 1: Site Collection App Catalog (Recommended)
 
 ##### 1. Create App Catalog
 
@@ -36,11 +36,11 @@ Access the site's app catalog we just created. Based on the above example, it wo
 
 ##### 3. Trust & Enable App
 
-Since we are installing it to a single site collection, select the `Make this solution available to all sites` option and then the `Deploy` button.
+Once you upload the application, a window to enable it will be displayed. Since we are installing it to a single site collection, select the `Make this solution available to all sites` option and then the `Deploy` button.
 
 ![Enable App](./images/enable-sc-app.png)
 
-#### Tenant App Catalog
+#### Option 2: Tenant App Catalog
 
 ##### 1. Access App Catalog
 
