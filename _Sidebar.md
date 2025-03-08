@@ -1,4 +1,5 @@
 * [[Home]]
+* [[App Overview]]
 * Setup
   * SharePoint Framework App
     * [[Create App Catalog]]
@@ -8,6 +9,4 @@
     * [[Create Function App]]
     * [[Configure Function App]]
   * [[Import Flow]]
-* Application
-  * [[App Configuration]]
-  * [[App Overview]]
+* [[App Configuration]]
