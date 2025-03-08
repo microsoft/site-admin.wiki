@@ -7,6 +7,13 @@ The Site Admin Tool helps site administrators manage their site collections. It 
 [Download](https://github.com/spsprinkles/site-admin/releases) the latest files from the releases page.
 
 * [[App Overview]]
+  * [[App Architecture]]
+  * [[App Permissions Tab]]
+  * [[Audit Tools Tab]]
+  * [[Changes Tab]]
+  * [[Management & Features Tab]]
+  * [[Search Tab]]
+  * [[Site Tab]]
 * Setup
   * SharePoint Framework App
     * [[Create App Catalog]]
@@ -16,13 +23,6 @@ The Site Admin Tool helps site administrators manage their site collections. It 
     * [[Create Function App]]
     * [[Configure Function App]]
   * [[Import Flow]]
-* [[App Configuration]]
-  * [[App Permissions Tab]]
-  * [[Audit Tools Tab]]
-  * [[Changes Tab]]
-  * [[Management & Features Tab]]
-  * [[Search Tab]]
-  * [[Site Tab]]
 
 ## Enhancements/Issues
 
