@@ -4,11 +4,18 @@
 
 This tab will hold read-only information of the site.
 
-### Search Property (Optional)
+* Date Created - The creation date of the site
+* Title - The title of the site
+* Site Template - The type of site
+* Hub Site - Flag determining if the site is a top level hub site
+* Connected to Hub - Flag determining if the site is connected to a hub site
+* Storage Used - Displays the current size of the site
+
+### [[Search Tab]]
 
 The search property tab will allow the user to set a custom property in the root web's property bag. This property can be configured with the search api to organize sites by organization/department. A textbox or dropdown can be used for the user to enter values. It's recommended to configure a dropdown to ensure the correct values are set.
 
-### Management
+### [[Management & Features Tab]]
 
 The management tab will allow you to set the following settings:
 
@@ -19,8 +26,6 @@ The management tab will allow you to set the following settings:
 * Enable Guest Access
 * Default Sensitivity Label
 
-### Features
-
 The features tab will allow you to set the following settings:
 
 * Comments On Site Pages Disabled
@@ -28,11 +33,11 @@ The features tab will allow you to set the following settings:
 * Show/Hide Content From Search Results
 * Social Bar On Site Pages Disabled
 
-### App Permissions
+### [[App Permissions Tab]]
 
 The app permissions will allow you to manage 3rd party application permissions to the site. This will require an application registration for the application with the `Sites.Selected` `Graph API` permission set for it.
 
-### Audit Tools
+### [[Audit Tools Tab]]
 
 The audit tool has the following reports:
 
@@ -44,7 +49,7 @@ The audit tool has the following reports:
 * Search Users
 * Unique Permissions
 
-### Top/Sub Site
+### Top/Sub [[Site Tab]]
 
 The top/sub site tab will display the selected web's properties. The `Sub Site Url` dropdown can be used to change the target sub site. The follow web properties can be set:
 
@@ -52,6 +57,12 @@ The top/sub site tab will display the selected web's properties. The `Sub Site U
 * Remove Site From Search Results
 * Search Scope
 
-### Changes
+### [[Changes Tab]]
 
-Any site/web configuration change will be displayed in this tab. The `Status` column will display if it will be completed immediately or within 5 minutes. This will be based on if the change can be completed through the SharePoint REST API or PowerShell. After clicking on `Apply Changes` the `Status` column will be updated with the confirmation of the request(s).
+Any configuration change set in the management/features/search/site tabs will be shown here for review, prior to applying them.
+
+### Problems/Requests
+
+![Help Tab](./images/tab-help.png)
+
+If you have any problems or have requests for enhancements, you can click on the links provided in the last tab of the webpart's configuration.

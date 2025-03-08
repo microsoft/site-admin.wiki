@@ -17,6 +17,12 @@ The Site Admin Tool helps site administrators manage their site collections. It 
     * [[Configure Function App]]
   * [[Import Flow]]
 * [[App Configuration]]
+  * [[App Permissions Tab]]
+  * [[Audit Tools Tab]]
+  * [[Changes Tab]]
+  * [[Management & Features Tab]]
+  * [[Search Tab]]
+  * [[Site Tab]]
 
 ## Enhancements/Issues
 
