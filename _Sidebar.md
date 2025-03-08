@@ -16,3 +16,4 @@
     * [[Create Function App]]
     * [[Configure Function App]]
   * [[Import Flow]]
+  * [[Map Crawled Property]]
