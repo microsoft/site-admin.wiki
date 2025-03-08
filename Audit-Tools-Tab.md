@@ -31,7 +31,7 @@ Finds all sharing link site groups and external users. The access to files will 
 
 # Lists/Libraries
 
-Displays the lists/libraries on the site with their default sensitivity label. Actions to set the default label on files of libraries is enabled.
+Displays the lists/libraries on the site with their default sensitivity label. Actions to set the default label on files of document and wiki libraries are available.
 
 ![Lists/Libraries](./images/list-libs.png)
 
