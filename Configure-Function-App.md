@@ -42,7 +42,13 @@ Copy the contents of the script from the releases page. Review the connection to
 
 ![Paste Script](./images/paste-script.png)
 
-### 8. Create Environment Variables
+### 8. Get Function API
+
+Click on the `Get function URL` menu item and note the api url.
+
+![Get Function API](./images/get-function-api.png)
+
+### 9. Create Environment Variables
 
 Click on `Environment variables` from the `Settings` menu. Click on `Add` to create the required environment variables for the script:
 
@@ -54,12 +60,12 @@ Once the variables are created, click on `Apply` and confirm the changes.
 
 ![Create Environment Variables](./images/create-env-vars.png)
 
-### 9. Enable CORS
+### 10. Enable CORS
 
 Select `CORS` under the `API` menu. Select the checkbox and enter your tenant url (Ex: `https://tenant.sharepoint.com`). Click on `Save` to apply the changes.
 
 ![Enable CORS](./images/enable-cors.png)
 
-### 10. Set IP Range
+### 11. Set IP Range
 
 _TODO: Need to complete this section._
