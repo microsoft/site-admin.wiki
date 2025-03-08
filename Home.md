@@ -21,8 +21,13 @@ This solution utilizes an Azure Function to complete the requests requiring Powe
 [Download](https://github.com/spsprinkles/site-admin/releases) the latest files from the releases page.
 
 * Setup
-  * [[Install SPFx]]
-  * [[Create Function App]]
+  * SharePoint Framework App
+    * [[Create App Catalog]]
+    * [[Install SPFx]]
+  * Function App
+    * [[Create App Registration]]
+    * [[Create Function App]]
+    * [[Configure Function App]]
   * [[Import Flow]]
 * Application
   * [[App Configuration]]
