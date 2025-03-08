@@ -46,6 +46,7 @@ The audit tool has the following reports:
 * External Users
 * Lists/Libraries
 * Search Documents
+* Search Property
 * Search Users
 * Unique Permissions
 
