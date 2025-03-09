@@ -6,7 +6,7 @@ This solution is recommended to be in a single location in the tenant for everyo
 
 ##### 1. Create App Catalog
 
-The first step is to create the app catalog in the site you want to install the solution to. I've provided both examples for completing this in PowerShell, based on your SharePOint PowerShell library prefrence. You can [reference this link](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog#configure-and-manage-site-collection-app-catalogs) for Microsoft's documentation on configuring an app catalog.
+The first step is to create the app catalog in the site you want to install the solution to. I've provided both examples for completing this in PowerShell, based on your SharePoint PowerShell library preference. You can [reference this link](https://learn.microsoft.com/en-us/sharepoint/dev/general-development/site-collection-app-catalog#configure-and-manage-site-collection-app-catalogs) for Microsoft's documentation on configuring an app catalog.
 
 ###### SharePoint PowerShell Library
 
