@@ -9,7 +9,7 @@
   * [[Site Tab]]
 * Setup
   * SharePoint Framework App
-    * [[Create App Catalog]]
+    * [[Install SPFx App]]
     * [[Create Site Admin Page]]
   * Function App
     * [[Create App Registration]]

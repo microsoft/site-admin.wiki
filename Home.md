@@ -16,7 +16,7 @@ The Site Admin Tool helps site administrators manage their site collections. It 
   * [[Site Tab]]
 * Setup
   * SharePoint Framework App
-    * [[Create App Catalog]]
+    * [[Install SPFx App]]
     * [[Create Site Admin Page]]
   * Function App
     * [[Create App Registration]]
