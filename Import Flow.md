@@ -1,3 +1,9 @@
+### Required Files
+
+Download the appropriate Power Automate Flow `SiteAdminTool.zip` file from the latest [release](https://github.com/spsprinkles/site-admin/releases). The environment will be appended to the file, for example DoD will be appended for the package targeting that environment's endpoints.
+
+### Create Power Automate Flow
+
 This power automate flow will utilize the `HTTP Execute` premium connector. The accounts used to setup this flow will require the appropriate `Premium` license. Download the power automate flow package from the [releases](https://github.com/spsprinkles/site-admin/releases).
 
 ### 1. Import Flow

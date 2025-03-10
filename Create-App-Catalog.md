@@ -1,3 +1,7 @@
+### Required Files
+
+Download the SPFx App package `site-admin.sppkg` file from the latest [release](https://github.com/spsprinkles/site-admin/releases).
+
 ### Tenant vs Site Collection App Catalog
 
 This solution is recommended to be in a single location in the tenant for everyone to use. We have two options for installing a solution for the tenant and a single site collection. If you install the app in the tenant app catalog, then it will be made available for anyone to install it within the tenant. To restrict this, you can install choose to install it to a site collection app catalog. Below will be the instructions for both options.

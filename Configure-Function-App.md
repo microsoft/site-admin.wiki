@@ -1,3 +1,7 @@
+### Required Files
+
+Download the PowerShell Script `function-app.ps1` file from the latest [release](https://github.com/spsprinkles/site-admin/releases).
+
 ### 1. Configure Profile
 
 Select `App files` under the `Functions` menu. Click on the selected file to change it to the `profile.ps1` script.
