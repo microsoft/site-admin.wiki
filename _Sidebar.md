@@ -10,7 +10,7 @@
 * Setup
   * SharePoint Framework App
     * [[Create App Catalog]]
-    * [[Install SPFx]]
+    * [[Create Site Admin Page]]
   * Function App
     * [[Create App Registration]]
     * [[Create Function App]]
