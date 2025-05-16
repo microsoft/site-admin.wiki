@@ -44,7 +44,14 @@ Search for `Sites` and select the `Sites.FullControl.All` permission.
 
 ![Select Permission](./images/select-permission.png)
 
-### 9. Grant Permission
+### 9. Add Permissions
+
+Repeat steps 6-8 and add the following permissions:
+
+* Graph API -> Directory.Read.All
+* SharePoint -> Sites.FullControl.All
+
+### 10. Grant Permission
 
 The permission will not be applied, until you grant the permission. Click on `Grant admin consent for Microsoft` and confirm the selection.
 
