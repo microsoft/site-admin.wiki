@@ -1,4 +1,4 @@
-![Site Tab](./images/tab-site.png)
+![Site Tab](../images/tab-site.png)
 
 The top/sub site tab will display the selected web's properties. The following configuration changes can be made:
 
@@ -12,6 +12,6 @@ The top/sub site tab will display the selected web's properties. The following c
 
 ### Switching Sites
 
-![Sub Site Dropdown](./images/tab-site-ddl.png)
+![Sub Site Dropdown](../images/tab-site-ddl.png)
 
 To display the settings of a sub-site, simply click on the dropdown and select it.

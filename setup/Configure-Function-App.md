@@ -6,19 +6,19 @@ Download the PowerShell Script `function-app.ps1` file from the latest [release]
 
 Select `App files` under the `Functions` menu. Click on the selected file to change it to the `profile.ps1` script.
 
-![Configure Profile](./images/configure-profile.png)
+![Configure Profile](../images/configure-profile.png)
 
 ### 2. Update Profile
 
 Comment out the highlighted section, and save the file.
 
-![Update Profile](./images/update-profile.png)
+![Update Profile](../images/update-profile.png)
 
 ### 3. Update Requirements
 
 Add `'PnP.PowerShell' = '2.12'` as the required library for the script, and save the file.
 
-![Update Requirements](./images/update-requirements.png)
+![Update Requirements](../images/update-requirements.png)
 
 _Note - v2.12 was the latest version at the time of creation of this page._
 
@@ -26,31 +26,31 @@ _Note - v2.12 was the latest version at the time of creation of this page._
 
 From the `Overview` menu, click on `Create function` under the `Functions` tab.
 
-![Create Function](./images/create-function.png)
+![Create Function](../images/create-function.png)
 
 ### 5. Select Template
 
 Select the `HTTP trigger` template, and click on `Next`.
 
-![Select Template](./images/select-template.png)
+![Select Template](../images/select-template.png)
 
 ### 6. Create Template
 
 Set the name and click on `Create`.
 
-![Create Template](./images/create-template.png)
+![Create Template](../images/create-template.png)
 
 ### 7. Paste Script
 
 Copy the contents of the script from the releases page. Review the connection to ensure it is configured for your environment. The `azureEnv` variable has an associated connection that is commented out. If you need to set the environment, make sure to update both lines of code.
 
-![Paste Script](./images/paste-script.png)
+![Paste Script](../images/paste-script.png)
 
 ### 8. Get Function API
 
 Click on the `Get function URL` menu item and note the api url.
 
-![Get Function API](./images/get-function-api.png)
+![Get Function API](../images/get-function-api.png)
 
 ### 9. Create Environment Variables
 
@@ -62,13 +62,13 @@ Click on `Environment variables` from the `Settings` menu. Click on `Add` to cre
 
 Once the variables are created, click on `Apply` and confirm the changes.
 
-![Create Environment Variables](./images/create-env-vars.png)
+![Create Environment Variables](../images/create-env-vars.png)
 
 ### 10. Enable CORS
 
 Select `CORS` under the `API` menu. Select the checkbox and enter your tenant url (Ex: `https://tenant.sharepoint.com`). Click on `Save` to apply the changes.
 
-![Enable CORS](./images/enable-cors.png)
+![Enable CORS](../images/enable-cors.png)
 
 ### 11. Set IP Range
 

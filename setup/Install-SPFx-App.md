@@ -36,13 +36,13 @@ Add-PnPSiteCollectionAppCatalog -Site https://tenant.sharepoint.com/sites/helpde
 
 Access the site's app catalog we just created. Based on the above example, it would be `https://tenant.sharepoint.com/sites/helpdesk/appcatalog`. Click on the `Upload` button and select the `site-admin.sppkg` SPFx package file.
 
-![Upload App](./images/upload-sc-app.png)
+![Upload App](../images/upload-sc-app.png)
 
 ##### 3. Trust & Enable App
 
 Once you upload the application, a window to enable it will be displayed. Since we are installing it to a single site collection, select the `Make this solution available to all sites` option and then the `Deploy` button.
 
-![Enable App](./images/enable-sc-app.png)
+![Enable App](../images/enable-sc-app.png)
 
 #### Option 2: Tenant App Catalog
 
@@ -50,28 +50,28 @@ Once you upload the application, a window to enable it will be displayed. Since 
 
 From the SharePoint Admin Center, select `More Features` and then click on the `Open` button under the `Apps` feature.
 
-![Access App Catalog](./images/admin-center.png)
+![Access App Catalog](../images/admin-center.png)
 
 ##### 2. Upload SPFx Package
 
 Click on the `Upload` button and select the `site-admin.sppkg` SPFx package file.
 
-![Upload App](./images/upload-app.png)
+![Upload App](../images/upload-app.png)
 
 ##### 3. Enable App
 
 We do not want to make the application available to all site collections, so we will select the option to `Only enable this app`, then click on the `Enable app` button to complete the request.
 
-![Enable App](./images/enable-tenant-app.png)
+![Enable App](../images/enable-tenant-app.png)
 
 ##### 4. Add App to Site
 
 Access the target site's `Site Contents` page to install the solution on. Select `New` and then click on `App`.
 
-![App App to Site](./images/add-app-to-site.png)
+![App App to Site](../images/add-app-to-site.png)
 
 ##### 5. Install App
 
 Find the `Site Admin` tool app, and click on `Add` to install it to the site.
 
-![Install App](./images/add-app.png)
+![Install App](../images/add-app.png)
