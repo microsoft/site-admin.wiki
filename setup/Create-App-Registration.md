@@ -2,7 +2,7 @@ The function app will use the SharePoint PnP PowerShell library to make configur
 
 ### Requirements
 
-A certificate will need to be generated and provided for this step. This is usually provided by the client, but for dev/test purposes, you can refer to [Create Self Signing Certificate] for details on creating a self-signing certificate.
+A certificate will need to be generated and provided for this step. This is usually provided by the client, but for dev/test purposes, you can refer to [[Create Self Signing Certificate]] for details on creating a self-signing certificate.
 
 ### Step 1. Create App Registration
 
