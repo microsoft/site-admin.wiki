@@ -10,7 +10,7 @@ This power automate flow will utilize the `HTTP Execute` premium connector. The 
 
 Access Power Automate, and select `My Flows` from the menu. Click on the `Import` menu and select `Import Package (Legacy)` to import the package file.
 
-![Import Flow](../images/import-flow.png)
+![Import Flow](./images/import-flow.png)
 
 ### 2. Import Package
 
@@ -21,22 +21,22 @@ After selecting the file, you will need to select the accounts to use for this f
 
 Once the connections are set, click on `Import` to add the flow to your environment.
 
-![Import Package](../images/import-package.png)
+![Import Package](./images/import-package.png)
 
 ### 3. Save Flow
 
 The flow will fail to import, but that's ok. Just click on `Save as a new flow` to complete this.
 
-![Save Flow](../images/save-flow.png)
+![Save Flow](./images/save-flow.png)
 
 ### 4. Update Flow
 
 Note the connectors that have warning icons. You will need to select each and update the accounts used for the connection. For the SharePoint connectors, you will need to update the `Site Url` and `List Name` for each connector.
 
-![Update Flow](../images/update-flow.png)
+![Update Flow](./images/update-flow.png)
 
 ### 5. Update Azure Function API
 
 Reference the function app url we noted earlier, and set the `URI` value of the `Call Azure Function` connector.
 
-![Update Function App API](../images/update-azure-function-api.png)
+![Update Function App API](./images/update-azure-function-api.png)

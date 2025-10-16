@@ -1,4 +1,4 @@
-![Site Tabs](../images/site-tabs.png)
+![Site Tabs](./images/site-tabs.png)
 
 ### Information
 
@@ -64,6 +64,6 @@ Any configuration change set in the management/features/search/site tabs will be
 
 ### Problems/Requests
 
-![Help Tab](../images/tab-help.png)
+![Help Tab](./images/tab-help.png)
 
 If you have any problems or have requests for enhancements, you can click on the links provided in the last tab of the webpart's configuration.

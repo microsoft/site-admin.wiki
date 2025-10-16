@@ -1,4 +1,4 @@
-![Architecture](../images/architecture.png)
+![Architecture](./images/architecture.png)
 
 The application uses a SharePoint list to store requests that are only configurable by PowerShell. A Power Automate flow is trigger on item creation to submit the request to the Azure Function App. The Power Automate Flow and Azure Function App PowerShell script can both be further customized for client customizations.
 
