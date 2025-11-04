@@ -44,6 +44,9 @@ Set the name and click on `Create`.
 
 Copy the contents of the script from the releases page. Review the connection to ensure it is configured for your environment. The `azureEnv` variable has an associated connection that is commented out. If you need to set the environment, make sure to update both lines of code.
 
+> [!IMPORTANT]
+> You must comment out the appropriate `Connect-PnP` lines of code. The lines of code to reference are 134, 163, 416 to update.
+
 ![Paste Script](./images/paste-script.png)
 
 ### 8. Get Function API
