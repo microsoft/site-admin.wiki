@@ -29,6 +29,9 @@ The flow will fail to import, but that's ok. Just click on `Save as a new flow` 
 
 ![Save Flow](./images/save-flow.png)
 
+> [!IMPORTANT]  
+> If the link is not present, retry the import but append ?v3=false to the url.
+
 ### 4. Update Flow
 
 Note the connectors that have warning icons. You will need to select each and update the accounts used for the connection. For the SharePoint connectors, you will need to update the `Site Url` and `List Name` for each connector.
