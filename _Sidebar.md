@@ -13,6 +13,7 @@
     * [[Create Site Admin Page]]
   * Function App
     * [[Create App Registration]]
+      * [[Create Self Signing Certificate]]
     * [[Create Function App]]
     * [[Configure Function App]]
   * [[Import Flow]]
