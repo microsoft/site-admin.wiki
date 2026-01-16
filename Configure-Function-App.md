@@ -70,6 +70,25 @@ Select `CORS` under the `API` menu. Select the checkbox and enter your tenant ur
 
 ![Enable CORS](./images/enable-cors.png)
 
-### 11. Set IP Range
+### 11. Add Inbound Network Rule
 
-_TODO: Need to complete this section._
+1. Select `Networking` from the left navigation
+2. Click on the `Enabled with no access restrictions` link
+
+![Networking](./images/networking.png)
+
+3. Select the option to `Enabled from select virtual networks and IP addresses`
+4. Click on `+Add` to add a new inbound rule
+5. Set the following properties:
+
+| Name | Value |
+| --- | --- |
+| Name | Allow Inbound from Azure Only |
+| Priority | 100 |
+| Type | Service Tag |
+| Service Tag | LogicApps |
+
+6. Click on `Add rule` to save the rule
+7. Check the box and click on `Confirm` to apply the changes
+
+![Inbound Rule](./images/networking-inbound-rule.png)
