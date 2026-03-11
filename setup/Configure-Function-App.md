@@ -98,6 +98,6 @@ Select `CORS` under the `API` menu. Select the checkbox and enter your tenant ur
 | Service Tag | LogicApps |
 
 6. Click on `Add rule` to save the rule
-7. Check the box and click on `Confirm` to apply the changes
+7. Click on `Save` and then confirm it by checking the box and clicking on `Confirm` to apply them
 
 ![Inbound Rule](./images/networking-inbound-rule.png)
