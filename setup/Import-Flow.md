@@ -32,11 +32,30 @@ The flow will fail to import, but that's ok. Just click on `Save as a new flow` 
 > [!IMPORTANT]  
 > If the link is not present, retry the import but append ?v3=false to the url.
 
+#### Error Importing Flow Remediation
+
+If you are unable to import the flow and do not receive the `Save as a new flow` link, then you will need to manually update the flow web url and list id values. Follow these steps to fix the issue:
+
+1. Extract the `SiteAdminTool.zip` file
+2. Edit the `Microsoft.Flow\flows\4cd4d6c1-b8ca-4dea-90ec-b8388867d580\definition.json` file
+3. Do a search and replace for the following values
+
+| Search | Replace |
+| --- | --- |
+| https://dattaspo.sharepoint.com/sites/Demo/site-admin | The url of the site containing the solution |
+| 1d4b1510-1ac5-4fd4-8a4f-1108327f2a41 | The guid of the `Site Admin Requests` list |
+
+> [!IMPORTANT]
+> You will need to complete the [[Create Site Admin Page]] step before this step in order for the list to be created.
+
 ### 4. Update Flow
 
 Note the connectors that have warning icons. You will need to select each and update the accounts used for the connection. For the SharePoint connectors, you will need to update the `Site Url` and `List Name` for each connector.
 
 ![Update Flow](./images/update-flow.png)
+
+> [!NOTE]
+> You do not need to complete this step, if you updated the definition file manually.
 
 ### 5. Update Azure Function API
 
