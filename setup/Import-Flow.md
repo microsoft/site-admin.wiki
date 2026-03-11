@@ -29,7 +29,7 @@ The flow will fail to import, but that's ok. Just click on `Save as a new flow` 
 
 ![Save Flow](./images/save-flow.png)
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > If the link is not present, retry the import but append ?v3=false to the url.
 
 #### Error Importing Flow Remediation
