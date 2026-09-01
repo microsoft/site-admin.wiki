@@ -24,6 +24,7 @@ The Site Admin Tool helps site administrators manage their site collections. It 
     * [[Configure Function App]]
   * [[Import Flow]]
   * [[Map Crawled Property]]
+  * [[Site Admin Owner Flow]]
 
 ## Enhancements/Issues
 
