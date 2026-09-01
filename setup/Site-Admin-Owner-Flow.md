@@ -17,22 +17,24 @@ Access Power Automate, and select `My Flows` from the menu. Click on the `Import
 After selecting the file, you will need to select the accounts to use for this flow. You may need to create a connection if one doesn't already exist. You will need to have a connection for the following:
 
 * SharePoint
-* Office 365 Outlook
 
 Once the connections are set, click on `Import` to add the flow to your environment.
 
-![Import Package](./images/import-package.png)
+![Import Package](./images/import-site-admin-owner-flow.png)
 
-### 3. Save Flow
+### 3. View Flow
 
-The flow will fail to import, but that's ok. Just click on `Save as a new flow` to complete this.
+After the flow is successfully imported, click on the `Open Flow` link.
 
-![Save Flow](./images/save-flow.png)
+![View Flow](./images/view-flow.png)
 
-> [!IMPORTANT]
-> If the link is not present, retry the import but append ?v3=false to the url.
+### 4. Flow URI
 
-### 4. Update Site Admin Tool
+Click on the first `manual` action, and then copy the `HTTP URL` value for the flow. We will need to reference this in the next step.
+
+![Flow URI](./images/flow-uri.png)
+
+### 5. Update Site Admin Tool
 
 Access the SharePoint page containing the Site Admin Tool webpart. Edit the page and reference the flow uri we noted earlier, and set the `Get Site Admin/Owners Flow` value to the flow uri.
 
