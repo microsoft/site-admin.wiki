@@ -38,4 +38,4 @@ Click on the first `manual` action, and then copy the `HTTP URL` value for the f
 
 Access the SharePoint page containing the Site Admin Tool webpart. Edit the page and reference the flow uri we noted earlier, and set the `Get Site Admin/Owners Flow` value to the flow uri.
 
-![Update Function App API](./images/update-webpart-function-api.png.png)
+![Update Function App API](./images/update-webpart-function-api.png)
